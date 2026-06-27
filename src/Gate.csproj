@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RepositoryUrl>https://github.com/Abderrelmsd/Gate</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/Abderrelmsd/Gate</PackageProjectUrl>
+    <PackageId>Gate</PackageId>
+    <Description>API rate limiting and per-tenant/per-plan quota enforcement tied to Tally, on ASP.NET Core rate limiting.</Description>
+    <RootNamespace>Gate</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="10.0.12" />
+    <PackageReference Include="Tally" Version="0.1.0" />
+    <PackageReference Include="Mesh" Version="0.1.0" />
+    <PackageReference Include="Bedrock" Version="0.1.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+</Project>
