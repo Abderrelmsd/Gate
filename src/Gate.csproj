@@ -13,7 +13,7 @@
     <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="10.0.12" />
     <PackageReference Include="Tally" Version="0.1.0" />
     <PackageReference Include="Mesh" Version="0.1.0" />
-    <PackageReference Include="Bedrock" Version="0.1.0" />
+    <PackageReference Include="Bedrock" Version="0.4.1" />
   </ItemGroup>
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
