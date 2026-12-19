@@ -7,7 +7,7 @@ Use it to stop one tenant from overwhelming your API (rate limits) and to enforc
 ## Install
 
 ```bash
-dotnet add package Gate
+dotnet add package abderrelmsd.Gate
 ```
 
 ## Quick start
