@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Gate</PackageProjectUrl>
     <PackageId>Gate</PackageId>
     <Description>API rate limiting and per-tenant/per-plan quota enforcement tied to Tally, on ASP.NET Core rate limiting.</Description>
+    <PackageTags>dotnet;csharp;rate-limiting;quotas;api;aspnet-core;multi-tenant</PackageTags>
     <RootNamespace>Gate</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
